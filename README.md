@@ -7,22 +7,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/Education-B.S.%20Software%20Engineering-purple?style=for-the-badge&logo=education" /></a>
-  <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/Program-VinUni%20AI%20Talent-indigo?style=for-the-badge&logo=analytics" /></a>
-  <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/Location-Hanoi,%20Vietnam-violet?style=for-the-badge&logo=googlemaps" /></a>
+  <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/Education-B.S.%20Software%20Engineering-purple?style=for-the-badge&logo=education" /></a>
+  <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/Program-VinUni%20AI%20Talent-indigo?style=for-the-badge&logo=analytics" /></a>
+  <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/Location-Hanoi,%20Vietnam-violet?style=for-the-badge&logo=googlemaps" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-mediumpurple?style=for-the-badge&logo=developer" /></a>
-  <a href="https://www.linkedin.com/in/dmhai203"><img src="https://img.shields.io/badge/LinkedIn-Harry%20Dang-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-mediumpurple?style=for-the-badge&logo=developer" /></a>
+  <a href="https://www.linkedin.com/in/haidm203"><img src="https://img.shields.io/badge/LinkedIn-Harry%20Dang-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:minhhai032000@gmail.com"><img src="https://img.shields.io/badge/Email-minhhai032000%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/GitHub-dmhai203-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/GitHub-haidm203-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghvc/?username=dmhai203&style=for-the-badge&color=blueviolet" />
-  <img src="https://img.shields.io/github/followers/dmhai203?label=Followers&style=for-the-badge&color=8A2BE2" />
-  <img src="https://img.shields.io/github/stars/dmhai203?label=Stars&style=for-the-badge&color=9C27B0" />
+  <img src="https://komarev.com/ghvc/?username=haidm203&style=for-the-badge&color=blueviolet" />
+  <img src="https://img.shields.io/github/followers/haidm203?label=Followers&style=for-the-badge&color=8A2BE2" />
+  <img src="https://img.shields.io/github/stars/haidm203?label=Stars&style=for-the-badge&color=9C27B0" />
 </p>
 
 ---
@@ -91,7 +91,7 @@ An advanced AI-powered learning path recommendation platform featuring interacti
 | **Performance** | Sub-second path generation using optimized LangGraph stateful transitions |
 | **Security** | RLS-aware data access, secure CSV platforms exports, and privacy-aware operations |
 | **Impact** | Automates next-step recommendations and reduces demo/release risks via automated QA guardrails |
-| **Repository** | [dmhai203/c2-app-009](https://github.com/dmhai203) |
+| **Repository** | [haidm203/c2-app-009](https://github.com/haidm203) |
 
 #### Professional Project Explanation
 Developed a LangGraph-based learning-path agent that dynamically utilizes learner history, profile assessments, and performance gaps to generate tailored educational trajectories. Implemented high-reliability RAG flows with structured response validation, keeping complete trace logs for continuous answer-quality evaluation. Established advanced backend admin controls including secure CSV export streams, analytical learner dashboards, and robust CI/CD integration pipelines with built-in seed protection.
@@ -205,35 +205,35 @@ Architected flexible relational and document-based data structures to adapt to c
 ## 📜 Professional Certifications
 
 ### Vingroup / VinUni
-- <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/Vingroup%20AI-AI%20Talent%20Program%20(Track%202)-indigo?style=for-the-badge&logo=cpu" /></a>
+- <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/Vingroup%20AI-AI%20Talent%20Program%20(Track%202)-indigo?style=for-the-badge&logo=cpu" /></a>
 
 ### Vietnam National University of Agriculture
-- <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/VNUA-Bachelor%20of%20Software%20Engineering-blue?style=for-the-badge&logo=education" /></a>
+- <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/VNUA-Bachelor%20of%20Software%20Engineering-blue?style=for-the-badge&logo=education" /></a>
 
 ### FPT Aptech
-- <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/FPT%20Aptech-Certificate%20in%20Software%20Engineering-red?style=for-the-badge&logo=code" /></a>
+- <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/FPT%20Aptech-Certificate%20in%20Software%20Engineering-red?style=for-the-badge&logo=code" /></a>
 
 ### AWS
-- <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" /></a> *(In progress)*
+- <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" /></a> *(In progress)*
 
 ### Oracle
-- <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/Oracle-Java%20SE%20Developer-E76F51?style=for-the-badge&logo=oracle&logoColor=white" /></a> *(In progress)*
+- <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/Oracle-Java%20SE%20Developer-E76F51?style=for-the-badge&logo=oracle&logoColor=white" /></a> *(In progress)*
 
 ### Cisco
-- <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/Cisco-CCNA%20Network%20Associate-1E88E5?style=for-the-badge&logo=cisco&logoColor=white" /></a> *(In progress)*
+- <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/Cisco-CCNA%20Network%20Associate-1E88E5?style=for-the-badge&logo=cisco&logoColor=white" /></a> *(In progress)*
 
 ### NPTEL
-- <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/NPTEL-Advanced%20Algorithms-green?style=for-the-badge&logo=google" /></a> *(In progress)*
+- <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/NPTEL-Advanced%20Algorithms-green?style=for-the-badge&logo=google" /></a> *(In progress)*
 
 ---
 
 ## 💻 Coding Profiles
 
 <p align="center">
-  <a href="https://leetcode.com/u/dmhai203/"><img src="https://img.shields.io/badge/LeetCode-dmhai203-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="https://www.hackerrank.com/profile/dmhai203"><img src="https://img.shields.io/badge/HackerRank-dmhai203-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
-  <a href="https://auth.geeksforgeeks.org/user/dmhai203"><img src="https://img.shields.io/badge/GeeksforGeeks-dmhai203-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
-  <a href="https://codechef.com/users/dmhai203"><img src="https://img.shields.io/badge/CodeChef-dmhai203-5B4636?style=for-the-badge&logo=codechef&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/haidm203/"><img src="https://img.shields.io/badge/LeetCode-haidm203-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://www.hackerrank.com/profile/haidm203"><img src="https://img.shields.io/badge/HackerRank-haidm203-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
+  <a href="https://auth.geeksforgeeks.org/user/haidm203"><img src="https://img.shields.io/badge/GeeksforGeeks-haidm203-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
+  <a href="https://codechef.com/users/haidm203"><img src="https://img.shields.io/badge/CodeChef-haidm203-5B4636?style=for-the-badge&logo=codechef&logoColor=white" /></a>
 </p>
 
 ---
@@ -241,12 +241,12 @@ Architected flexible relational and document-based data structures to adapt to c
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dmhai203&show_icons=true&theme=tokyonight&count_private=true" alt="Harry's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dmhai203&theme=tokyonight" alt="Harry's GitHub Streak" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=haidm203&show_icons=true&theme=tokyonight&count_private=true" alt="Harry's GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=haidm203&theme=tokyonight" alt="Harry's GitHub Streak" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dmhai203&layout=compact&theme=tokyonight" alt="Harry's Top Languages" width="60%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haidm203&layout=compact&theme=tokyonight" alt="Harry's Top Languages" width="60%" />
 </p>
 
 ---
@@ -254,7 +254,7 @@ Architected flexible relational and document-based data structures to adapt to c
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dmhai203&theme=tokyonight&margin-w=15&margin-h=15" alt="trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=haidm203&theme=tokyonight&margin-w=15&margin-h=15" alt="trophies" />
 </p>
 
 ---
@@ -262,15 +262,7 @@ Architected flexible relational and document-based data structures to adapt to c
 ## 📈 Contribution Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dmhai203&bg_color=1a1b26&color=7000ff&line=7000ff&point=ffffff&area=true&hide_border=true" alt="Harry's activity graph" width="100%" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dmhai203/dmhai203/output/github-contribution-grid-snake.svg" alt="snake animation" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=haidm203&bg_color=1a1b26&color=7000ff&line=7000ff&point=ffffff&area=true&hide_border=true" alt="Harry's activity graph" width="100%" />
 </p>
 
 ---
@@ -290,9 +282,9 @@ open_to: ["Applied AI Backend Engineer", "AI Platform Engineer", "AI Ops Enginee
 
 <p align="center">
   <a href="mailto:minhhai032000@gmail.com"><img src="https://img.shields.io/badge/Gmail-minhhai032000%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/dmhai203"><img src="https://img.shields.io/badge/LinkedIn-Harry%20Dang-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/GitHub-dmhai203-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://github.com/dmhai203"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-mediumpurple?style=for-the-badge&logo=developer" /></a>
+  <a href="https://www.linkedin.com/in/haidm203"><img src="https://img.shields.io/badge/LinkedIn-Harry%20Dang-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/GitHub-haidm203-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-mediumpurple?style=for-the-badge&logo=developer" /></a>
 </p>
 
 ---
