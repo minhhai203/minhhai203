@@ -91,7 +91,7 @@ An advanced AI-powered learning path recommendation platform featuring interacti
 | **Performance** | Sub-second path generation using optimized LangGraph stateful transitions |
 | **Security** | RLS-aware data access, secure CSV platforms exports, and privacy-aware operations |
 | **Impact** | Automates next-step recommendations and reduces demo/release risks via automated QA guardrails |
-| **Repository** | [haidm203/c2-app-009](https://github.com/haidm203) |
+| **Repository** | [haidm203/c2-app-009](https://github.com/haidm203/c2-app-009) |
 
 #### Professional Project Explanation
 Developed a LangGraph-based learning-path agent that dynamically utilizes learner history, profile assessments, and performance gaps to generate tailored educational trajectories. Implemented high-reliability RAG flows with structured response validation, keeping complete trace logs for continuous answer-quality evaluation. Established advanced backend admin controls including secure CSV export streams, analytical learner dashboards, and robust CI/CD integration pipelines with built-in seed protection.
@@ -241,12 +241,12 @@ Architected flexible relational and document-based data structures to adapt to c
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=haidm203&show_icons=true&theme=tokyonight&count_private=true" alt="Harry's GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=haidm203&show_icons=true&theme=tokyonight&count_private=true" alt="Harry's GitHub Stats" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=haidm203&theme=tokyonight" alt="Harry's GitHub Streak" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haidm203&layout=compact&theme=tokyonight" alt="Harry's Top Languages" width="60%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=haidm203&layout=compact&theme=tokyonight" alt="Harry's Top Languages" width="60%" />
 </p>
 
 ---
@@ -254,7 +254,7 @@ Architected flexible relational and document-based data structures to adapt to c
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=haidm203&theme=tokyonight&margin-w=15&margin-h=15" alt="trophies" />
+  <img src="https://github-trophies.devomb.com/?username=haidm203&theme=tokyonight&margin-w=15&margin-h=15" alt="trophies" />
 </p>
 
 ---
