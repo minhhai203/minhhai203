@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title">
+  <title id="title">Harry Dang — Applied AI &amp; Backend Engineer</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".2">
+      <stop stop-color="#10192f"/>
+      <stop offset=".63" stop-color="#175751"/>
+      <stop offset="1" stop-color="#231c4b"/>
+    </linearGradient>
+    <linearGradient id="wave">
+      <stop stop-color="#75edff" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#60e8ff"/>
+      <stop offset=".73" stop-color="#9e98ff"/>
+      <stop offset="1" stop-color="#efa1ff"/>
+    </linearGradient>
+    <pattern id="points" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1.5" fill="#bbcaff" opacity=".24"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1200" height="240" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="240" fill="url(#sky)"/>
+    <rect x="580" width="620" height="240" fill="url(#points)"/>
+    <g stroke="url(#wave)" stroke-width="2" fill="none">
+      <path d="M582 190.0 C736 195.0 757 16.0 849 60.0 S1080 265.0 1250 -27.0"/>
+      <path d="M582 193.0 C736 190.5 757 13.0 849 66.0 S1080 251.5 1250 -24.0"/>
+      <path d="M582 196.0 C736 186.0 757 10.0 849 72.0 S1080 238.0 1250 -21.0"/>
+      <path d="M582 199.0 C736 181.5 757 7.0 849 78.0 S1080 224.5 1250 -18.0"/>
+      <path d="M582 202.0 C736 177.0 757 4.0 849 84.0 S1080 211.0 1250 -15.0"/>
+      <path d="M582 205.0 C736 172.5 757 1.0 849 90.0 S1080 197.5 1250 -12.0"/>
+      <path d="M582 208.0 C736 168.0 757 -2.0 849 96.0 S1080 184.0 1250 -9.0"/>
+      <path d="M582 211.0 C736 163.5 757 -5.0 849 102.0 S1080 170.5 1250 -6.0"/>
+      <path d="M582 214.0 C736 159.0 757 -8.0 849 108.0 S1080 157.0 1250 -3.0"/>
+      <path d="M582 217.0 C736 154.5 757 -11.0 849 114.0 S1080 143.5 1250 0.0"/>
+      <path d="M582 220.0 C736 150.0 757 -14.0 849 120.0 S1080 130.0 1250 3.0"/>
+      <path d="M582 223.0 C736 145.5 757 -17.0 849 126.0 S1080 116.5 1250 6.0"/>
+      <path d="M582 226.0 C736 141.0 757 -20.0 849 132.0 S1080 103.0 1250 9.0"/>
+      <path d="M582 229.0 C736 136.5 757 -23.0 849 138.0 S1080 89.5 1250 12.0"/>
+      <path d="M582 232.0 C736 132.0 757 -26.0 849 144.0 S1080 76.0 1250 15.0"/>
+      <path d="M582 235.0 C736 127.5 757 -29.0 849 150.0 S1080 62.5 1250 18.0"/>
+      <path d="M582 238.0 C736 123.0 757 -32.0 849 156.0 S1080 49.0 1250 21.0"/>
+      <path d="M582 241.0 C736 118.5 757 -35.0 849 162.0 S1080 35.5 1250 24.0"/>
+      <path d="M582 244.0 C736 114.0 757 -38.0 849 168.0 S1080 22.0 1250 27.0"/>
+      <path d="M582 247.0 C736 109.5 757 -41.0 849 174.0 S1080 8.5 1250 30.0"/>
+      <path d="M582 250.0 C736 105.0 757 -44.0 849 180.0 S1080 -5.0 1250 33.0"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="62" y="119" font-size="88" font-weight="700" letter-spacing="-3" fill="#f8fbff">Harry Dang</text>
+      <text x="66" y="177" font-size="38" fill="#a4eaff">Applied AI &amp; Backend Engineer</text>
+    </g>
+  </g>
+</svg>
