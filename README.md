@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=21,2,22,23&height=280&section=header&text=Harry%20Dang&fontSize=70&fontColor=fff&animation=fadeIn" width="100%" />
+  <img src="./assets/header.svg" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=600&lines=Applied+AI+Backend+Engineer;RAG+%26+AI+Ops+Specialist;Production-Grade+Backend+Developer" />
+  <img src="./assets/typing.svg" />
 </p>
 
 <p align="center">
@@ -20,9 +20,9 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghvc/?username=haidm203&style=for-the-badge&color=blueviolet" />
-  <img src="https://img.shields.io/github/followers/haidm203?label=Followers&style=for-the-badge&color=8A2BE2" />
-  <img src="https://img.shields.io/github/stars/haidm203?label=Stars&style=for-the-badge&color=9C27B0" />
+  <img src="https://komarev.com/ghpvc/?username=minhhai203&style=for-the-badge&color=blueviolet" />
+  <img src="https://img.shields.io/github/followers/minhhai203?label=Followers&style=for-the-badge&color=8A2BE2" />
+  <img src="https://img.shields.io/github/stars/minhhai203?label=Stars&style=for-the-badge&color=9C27B0" />
 </p>
 
 ---
@@ -220,7 +220,7 @@ Architected flexible relational and document-based data structures to adapt to c
 - <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/Oracle-Java%20SE%20Developer-E76F51?style=for-the-badge&logo=oracle&logoColor=white" /></a> *(In progress)*
 
 ### Cisco
-- <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/Cisco-CCNA%20Network%20Associate-1E88E5?style=for-the-badge&logo=cisco&logoColor=white" /></a> *(In progress)*
+- <a href="https://github.com/haidm203"><img src="./assets/cisco.svg" /></a> *(In progress)*
 
 ### NPTEL
 - <a href="https://github.com/haidm203"><img src="https://img.shields.io/badge/NPTEL-Advanced%20Algorithms-green?style=for-the-badge&logo=google" /></a> *(In progress)*
@@ -230,7 +230,7 @@ Architected flexible relational and document-based data structures to adapt to c
 ## 💻 Coding Profiles
 
 <p align="center">
-  <a href="https://leetcode.com/u/haidm203/"><img src="https://img.shields.io/badge/LeetCode-haidm203-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://leetcode.com/u/haidm203/"><img src="./assets/leetcode.svg" /></a>
   <a href="https://www.hackerrank.com/profile/haidm203"><img src="https://img.shields.io/badge/HackerRank-haidm203-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
   <a href="https://auth.geeksforgeeks.org/user/haidm203"><img src="https://img.shields.io/badge/GeeksforGeeks-haidm203-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
   <a href="https://codechef.com/users/haidm203"><img src="https://img.shields.io/badge/CodeChef-haidm203-5B4636?style=for-the-badge&logo=codechef&logoColor=white" /></a>
@@ -241,12 +241,12 @@ Architected flexible relational and document-based data structures to adapt to c
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=haidm203&show_icons=true&theme=tokyonight&count_private=true" alt="Harry's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=haidm203&theme=tokyonight" alt="Harry's GitHub Streak" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=minhhai203&show_icons=true&theme=tokyonight&count_private=true" alt="Harry's GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=minhhai203&theme=tokyonight" alt="Harry's GitHub Streak" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=haidm203&layout=compact&theme=tokyonight" alt="Harry's Top Languages" width="60%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=minhhai203&layout=compact&theme=tokyonight" alt="Harry's Top Languages" width="60%" />
 </p>
 
 ---
@@ -254,7 +254,7 @@ Architected flexible relational and document-based data structures to adapt to c
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-trophies.devomb.com/?username=haidm203&theme=tokyonight&margin-w=15&margin-h=15" alt="trophies" />
+  <img src="https://github-trophies.devomb.com/?username=minhhai203&theme=tokyonight&margin-w=15&margin-h=15" alt="trophies" />
 </p>
 
 ---
@@ -262,7 +262,7 @@ Architected flexible relational and document-based data structures to adapt to c
 ## 📈 Contribution Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=haidm203&bg_color=1a1b26&color=7000ff&line=7000ff&point=ffffff&area=true&hide_border=true" alt="Harry's activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=minhhai203&bg_color=1a1b26&color=7000ff&line=7000ff&point=ffffff&area=true&hide_border=true" alt="Harry's activity graph" width="100%" />
 </p>
 
 ---
@@ -294,5 +294,5 @@ open_to: ["Applied AI Backend Engineer", "AI Platform Engineer", "AI Ops Enginee
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=21,2,22,23&height=150&section=footer&theme=dark" width="100%" />
+  <img src="./assets/footer.svg" width="100%" />
 </p>
