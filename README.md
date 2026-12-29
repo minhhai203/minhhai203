@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="#-education--certifications"><img src="https://img.shields.io/badge/Education-B.S.%20Software%20Engineering-185A9D?style=for-the-badge" alt="B.S. Software Engineering" /></a>
-  <a href="#-education--certifications"><img src="https://img.shields.io/badge/Program-VinUni%20AI%20Talent-11776F?style=for-the-badge" alt="VinUni AI Talent" /></a>
+  <a href="#user-content--education--certifications"><img src="https://img.shields.io/badge/Education-B.S.%20Software%20Engineering-185A9D?style=for-the-badge" alt="B.S. Software Engineering" /></a>
+  <a href="#user-content--education--certifications"><img src="https://img.shields.io/badge/Program-VinUni%20AI%20Talent-11776F?style=for-the-badge" alt="VinUni AI Talent" /></a>
   <img src="https://img.shields.io/badge/Location-Hanoi,%20Vietnam-7952B3?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Hanoi, Vietnam" />
 </p>
 
 <p align="center">
-  <a href="#-featured-projects"><img src="https://img.shields.io/badge/Portfolio-Projects-7952B3?style=for-the-badge" alt="Portfolio · Featured Projects" /></a>
+  <a href="#user-content--featured-projects"><img src="https://img.shields.io/badge/Portfolio-Projects-7952B3?style=for-the-badge" alt="Portfolio · Featured Projects" /></a>
   <a href="https://github.com/minhhai203"><img src="https://img.shields.io/badge/GitHub-minhhai203-233047?style=for-the-badge&logo=github&logoColor=white" alt="GitHub · minhhai203" /></a>
   <a href="https://www.linkedin.com/in/haidm203"><img src="https://img.shields.io/badge/LinkedIn-Harry%20Dang-185A9D?style=for-the-badge" alt="Harry Dang on LinkedIn" /></a><br />
   <a href="mailto:minhhai032000@gmail.com"><img src="https://img.shields.io/badge/Email-minhhai032000%40gmail.com-11776F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Harry Dang" /></a>
@@ -316,7 +316,7 @@ open_to: ["Applied AI Backend Engineer", "AI Platform Engineer", "AI Ops Enginee
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="#-featured-projects"><img src="https://img.shields.io/badge/Portfolio-Projects-7952B3?style=for-the-badge" alt="Portfolio · Featured Projects" /></a>
+  <a href="#user-content--featured-projects"><img src="https://img.shields.io/badge/Portfolio-Projects-7952B3?style=for-the-badge" alt="Portfolio · Featured Projects" /></a>
   <a href="https://github.com/minhhai203"><img src="https://img.shields.io/badge/GitHub-minhhai203-233047?style=for-the-badge&logo=github&logoColor=white" alt="GitHub · minhhai203" /></a>
   <a href="https://www.linkedin.com/in/haidm203"><img src="https://img.shields.io/badge/LinkedIn-Harry%20Dang-185A9D?style=for-the-badge" alt="Harry Dang on LinkedIn" /></a><br />
   <a href="mailto:minhhai032000@gmail.com"><img src="https://img.shields.io/badge/Email-minhhai032000%40gmail.com-11776F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Harry Dang" /></a>
